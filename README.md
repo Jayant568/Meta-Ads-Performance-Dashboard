@@ -41,3 +41,6 @@ accordingly.
 4. Best times = afternoons & evenings → schedule ads accordingly. 
 5. Geography → volume from India/Brazil, value from Germany/UK → segment 
 strategies.
+
+Screenshot:
+![Dashboard Preview](https://github.com/Jayant568/Meta-Ads-Performance-Dashboard/blob/main/meta%20dashboard.png)
